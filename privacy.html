@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Rclone Drive</title>
+  <meta name="description" content="Privacy Policy for the Rclone Drive OAuth application.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt=""> Rclone Drive</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 29, 2026</p>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>
+        Rclone Drive ("the Application") is a personal OAuth 2.0 client used with the
+        open-source rclone command-line tool. It is operated by its owner for the purpose
+        of backing up and synchronizing files between a private home server and the owner's
+        own Google Drive account. This policy explains what information the Application
+        accesses, how it is used, and the choices available to the user.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information the Application accesses</h2>
+      <p>When the user grants access through Google's OAuth consent screen, the Application requests the Google Drive scope (<code>https://www.googleapis.com/auth/drive</code>) and may access:</p>
+      <ul>
+        <li>Basic account information associated with the authorized Google Account, such as the email address, to identify the Drive being accessed.</li>
+        <li>Google Drive files, file content, and file metadata (such as file names, identifiers, folder structure, sizes, and timestamps) as needed to perform the synchronization and backup operations requested by the user.</li>
+      </ul>
+      <p>The Application does not access any other Google services or data.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. How information is used</h2>
+      <p>Information is used solely to perform the file operations the user requests, such as uploading, downloading, listing, copying, moving, and deleting files in the user's Google Drive. Transfers occur directly between Google Drive and the owner's private server.</p>
+      <p>Information is never used for advertising, profiling, creditworthiness, or any purpose unrelated to the user's file synchronization and backup.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Storage and security</h2>
+      <ul>
+        <li>OAuth access and refresh tokens are stored only in the rclone configuration file on the owner's private server, protected by the server's file permissions.</li>
+        <li>File data is transferred over encrypted HTTPS connections between the server and Google's APIs.</li>
+        <li>The Application does not operate any external server, database, or cloud service of its own, and it does not send data to any third party.</li>
+        <li>This website is a static informational site. It sets no cookies and uses no analytics or tracking scripts.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Sharing and disclosure</h2>
+      <p>The Application does not sell, rent, trade, or transfer information to third parties. Information is not shared with advertisers, data brokers, or any other external party. No information is read by anyone other than the Application's owner, except as required by applicable law.</p>
+      <p class="note">
+        Rclone Drive's use and transfer to any other app of information received from
+        Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+    </section>
+
+    <section class="card" id="deletion">
+      <h2>6. Data retention and deletion</h2>
+      <p>Tokens remain on the owner's private server until they are deleted. The user can revoke the Application's access at any time and delete stored credentials as follows:</p>
+      <ol>
+        <li>Revoke access from the Google Account permissions page: <a href="https://myaccount.google.com/permissions" rel="noopener">https://myaccount.google.com/permissions</a>.</li>
+        <li>Remove the remote's entry from the rclone configuration on the server (for example with <code>rclone config delete &lt;remote&gt;</code>), which deletes the stored tokens.</li>
+        <li>Files stored in Google Drive can be deleted by the user directly in Google Drive; local copies on the server can be deleted from the server itself.</li>
+      </ol>
+      <p>After revocation, the Application can no longer access the Google Account's data.</p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to this policy</h2>
+      <p>This policy may be updated to reflect changes in the Application. Updates will be published on this page with a revised effective date.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact</h2>
+      <p>For questions or requests regarding this Privacy Policy, contact:</p>
+      <p><a href="mailto:cigb006814196@gmail.com">cigb006814196@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 Rclone Drive</span>
+      <span><a href="index.html">Home</a> · <a href="terms.html">Terms</a> · <a href="mailto:cigb006814196@gmail.com">Contact</a></span>
+    </div>
+  </footer>
+</body>
+</html>
